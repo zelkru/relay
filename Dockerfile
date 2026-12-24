@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # --- build ---
-FROM maven:3.9-eclipse-temurin-21 AS build
+FROM maven:3.10-eclipse-temurin-25 AS build
 WORKDIR /build
 
 # Cache dependencies in their own layer, invalidated only when pom.xml changes.
@@ -12,7 +12,7 @@ COPY src ./src
 RUN mvn -B clean package -DskipTests
 
 # --- runtime ---
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 WORKDIR /app
 
 RUN addgroup -S relay && adduser -S relay -G relay

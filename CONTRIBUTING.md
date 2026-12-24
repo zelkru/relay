@@ -6,7 +6,7 @@ This is a monorepo with four parts:
 
 | Path | What it is | Stack |
 |---|---|---|
-| `/` | The API and delivery worker | Spring Boot 3, Java 21, Maven |
+| `/` | The API and delivery worker | Spring Boot 4, Java 25, Maven |
 | `web/` | The dashboard (endpoints, topics, deliveries) | Next.js, pnpm |
 | `docs/` | The docs/landing site | Next.js + Fumadocs, pnpm |
 | `sdk/` | The Node client (`@zelkru/hook-sdk`) | TypeScript, pnpm |

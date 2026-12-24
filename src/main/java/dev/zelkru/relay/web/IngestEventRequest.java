@@ -1,7 +1,7 @@
 package dev.zelkru.relay.web;
 
-import com.fasterxml.jackson.databind.JsonNode;
 import jakarta.validation.constraints.NotNull;
+import tools.jackson.databind.JsonNode;
 
 public record IngestEventRequest(@NotNull JsonNode payload) {
 }
