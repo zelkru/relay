@@ -351,7 +351,7 @@ function Footer() {
             SDK
           </Link>
           <a
-            href="https://github.com/zelkru/hook"
+            href="https://github.com/zelkru/whk"
             target="_blank"
             rel="noreferrer"
             className="hover:text-fd-foreground"

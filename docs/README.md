@@ -1,6 +1,6 @@
 # relay docs
 
-Documentation site for [relay](https://github.com/zelkru/hook), built with
+Documentation site for [relay](https://github.com/zelkru/whk), built with
 [Fumadocs](https://fumadocs.dev).
 
 ## Development

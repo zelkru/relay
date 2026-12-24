@@ -1,4 +1,4 @@
-# Relay
+# whk
 
 A multi-tenant webhook delivery service. Publish events to topics, fan them out
 to every subscribed endpoint, sign each payload, and retry failures automatically.
