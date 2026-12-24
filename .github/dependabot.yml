@@ -4,38 +4,40 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      maven:
+        patterns: ["*"]
+        update-types: [minor, patch]
 
   - package-ecosystem: npm
-    directory: /web
+    directories: [/web, /sdk, /docs]
     schedule:
       interval: weekly
-
-  - package-ecosystem: npm
-    directory: /sdk
-    schedule:
-      interval: weekly
-
-  - package-ecosystem: npm
-    directory: /docs
-    schedule:
-      interval: weekly
+    groups:
+      npm:
+        patterns: ["*"]
+        update-types: [minor, patch]
 
   - package-ecosystem: docker
-    directory: /
+    directories: [/, /web, /docs]
     schedule:
       interval: weekly
-
-  - package-ecosystem: docker
-    directory: /web
-    schedule:
-      interval: weekly
-
-  - package-ecosystem: docker
-    directory: /docs
-    schedule:
-      interval: weekly
+    groups:
+      docker:
+        patterns: ["*"]
+    ignore:
+      # Stay on LTS runtimes: move these majors by hand when the next LTS ships.
+      - dependency-name: node
+        update-types: [version-update:semver-major]
+      - dependency-name: eclipse-temurin
+        update-types: [version-update:semver-major]
+      # The Maven image tag carries the JDK version, so it moves together with the runtime.
+      - dependency-name: maven
 
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
