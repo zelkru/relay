@@ -1,5 +1,5 @@
 {
-  "name": "@zeldxh/relay-sdk",
+  "name": "@zelkru/hook-sdk",
   "version": "0.1.0",
   "private": true,
   "description": "Node.js client for the relay webhook delivery API: publish events and verify inbound webhook signatures.",

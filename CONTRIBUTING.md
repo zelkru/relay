@@ -9,7 +9,7 @@ This is a monorepo with four parts:
 | `/` | The API and delivery worker | Spring Boot 3, Java 21, Maven |
 | `web/` | The dashboard (endpoints, topics, deliveries) | Next.js, pnpm |
 | `docs/` | The docs/landing site | Next.js + Fumadocs, pnpm |
-| `sdk/` | The Node client (`@zeldxh/relay-sdk`) | TypeScript, pnpm |
+| `sdk/` | The Node client (`@zelkru/hook-sdk`) | TypeScript, pnpm |
 
 ## Running it locally
 

@@ -4,7 +4,7 @@ export const docsImageRoute = '/og/docs';
 export const docsContentRoute = '/llms.mdx/docs';
 
 export const gitConfig = {
-  user: 'zeldxh',
+  user: 'zelkru',
   repo: 'relay',
   branch: 'main',
 };
@@ -13,7 +13,7 @@ export const gitConfig = {
 // JSON-LD). Falls back to localhost so `pnpm dev`/self-hosted builds without
 // NEXT_PUBLIC_SITE_URL set still produce valid (if not publicly resolvable) metadata.
 export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3001';
-export const orgName = 'zeldxh';
+export const orgName = 'zelkru';
 export const tagline = 'Webhooks that deliver themselves.';
 export const siteDescription =
   'Relay is an open-source, self-hosted webhook delivery service: publish an event to a topic, ' +

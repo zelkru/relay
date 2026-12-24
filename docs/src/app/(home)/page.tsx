@@ -188,8 +188,8 @@ function CodePanel() {
       </div>
       <pre className="overflow-x-auto p-5 text-[13px] leading-relaxed">
         <code className="font-mono">
-          <span className="text-fd-muted-foreground">{'// npm i @zeldxh/relay-sdk'}</span>{'\n'}
-          <Kw>import</Kw> {'{ RelayClient }'} <Kw>from</Kw> <Str>&quot;@zeldxh/relay-sdk&quot;</Str>;{'\n\n'}
+          <span className="text-fd-muted-foreground">{'// npm i @zelkru/relay-sdk'}</span>{'\n'}
+          <Kw>import</Kw> {'{ RelayClient }'} <Kw>from</Kw> <Str>&quot;@zelkru/relay-sdk&quot;</Str>;{'\n\n'}
           <Kw>const</Kw> relay = <Kw>new</Kw> RelayClient({'{'}{'\n'}
           {'  '}apiKey: process.env.RELAY_API_KEY!,{'\n'}
           {'}'});{'\n\n'}
@@ -351,7 +351,7 @@ function Footer() {
             SDK
           </Link>
           <a
-            href="https://github.com/zeldxh/relay"
+            href="https://github.com/zelkru/hook"
             target="_blank"
             rel="noreferrer"
             className="hover:text-fd-foreground"
